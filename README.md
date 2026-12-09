@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Farid 👋
 
-<!--
-**faridaliyev2007/faridaliyev2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at **ADA University** (Baku, Azerbaijan), interested in software development and artificial intelligence.
 
-Here are some ideas to get you started:
+- 🛰️ Co-built **[Polyphonic Earth](https://github.com/amil060/polyphonic-earth)** at the NASA Space Apps Challenge 2026: a web app that turns NASA Earth data into accessible, real-time music for blind and low-vision people
+- 🌱 Currently learning: Machine Learning
+- 🤝 Volunteering with AIESEC in Azerbaijan (iGV Realization Team)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+**[Polyphonic Earth](https://amil060.github.io/polyphonic-earth/)** · NASA Space Apps Challenge 2026, Mingachevir
+I worked on design and web development. The app reads NASA Earth Information Center visualizations in the browser, decodes each pixel back into its data value and plays it as music with Tone.js. It has listen and watch modes, sound captions, keyboard and screen-reader support, and four languages.
+
+## Tech
+
+**Languages:** Python · C++ · Java · Lua · JavaScript
+**Web:** HTML · CSS · JavaScript · Tone.js
+**Tools:** Git & GitHub · Canva
+
+## Contact
+
+- Email: ferid2007aliyev@gmail.com
